@@ -8,7 +8,7 @@
 PRODUCT_NAME = fitwnata_app
 
 // The application's bundle identifier
-PRODUCT_BUNDLE_IDENTIFIER = com.fitwnata.fitnessApp
+PRODUCT_BUNDLE_IDENTIFIER = com.fitwnata.fitnessapp
 
 // The copyright displayed in application information
 PRODUCT_COPYRIGHT = Copyright © 2025 com.fitwnata. All rights reserved.

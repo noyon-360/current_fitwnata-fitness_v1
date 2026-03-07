@@ -16,7 +16,7 @@ plugins {
 }
 
 android {
-    namespace = "com.fitwnata.fitness_app"
+    namespace = "com.fitwnata.fitnessapp"
     compileSdk = 36
     ndkVersion = "27.0.12077973"
 
@@ -34,7 +34,7 @@ android {
         abortOnError = false
     }
     defaultConfig {
-        applicationId = "com.fitwnata.fitness_app"
+        applicationId = "com.fitwnata.fitnessapp"
         minSdk = 25
         targetSdk = 36
         versionCode = flutter.versionCode

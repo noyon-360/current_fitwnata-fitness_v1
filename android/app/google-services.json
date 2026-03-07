@@ -9,7 +9,7 @@
       "client_info": {
         "mobilesdk_app_id": "1:860233697629:android:79b6ed06ea26dcdb1d80b4",
         "android_client_info": {
-          "package_name": "com.fitwnata.fitness_app"
+          "package_name": "com.fitwnata.fitnessapp"
         }
       },
       "oauth_client": [
@@ -17,7 +17,7 @@
           "client_id": "860233697629-2lu7qf9lno699n9fj25rfs3487e953if.apps.googleusercontent.com",
           "client_type": 1,
           "android_info": {
-            "package_name": "com.fitwnata.fitness_app",
+            "package_name": "com.fitwnata.fitnessapp",
             "certificate_hash": "e9c6f1b95ed6fee70a31b9679e4ec7141f9b1d5f"
           }
         },
@@ -25,7 +25,7 @@
           "client_id": "860233697629-85hcu7kuvf159732avgigga3q7alppqf.apps.googleusercontent.com",
           "client_type": 1,
           "android_info": {
-            "package_name": "com.fitwnata.fitness_app",
+            "package_name": "com.fitwnata.fitnessapp",
             "certificate_hash": "fe4b749079aab1fed4b0d691b568388e20b0e87a"
           }
         },
@@ -50,7 +50,7 @@
               "client_id": "860233697629-b0jd9kl0pjbar5gqlsavuk3caavtadhd.apps.googleusercontent.com",
               "client_type": 2,
               "ios_info": {
-                "bundle_id": "com.fitwnata.fitness"
+                "bundle_id": "com.fitwnata.fitnessapp"
               }
             }
           ]

@@ -1,4 +1,4 @@
-package com.fitwnata.fitness_app
+package com.fitwnata.fitnessapp
 
 import io.flutter.embedding.android.FlutterFragmentActivity
 
