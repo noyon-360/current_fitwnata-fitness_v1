@@ -30,6 +30,7 @@ migrate_working_dir/
 .env
 .env.*
 !.env.example
+!.env.flutter
 !.env.flutter.example
 .flutter-plugins
 .flutter-plugins-dependencies
